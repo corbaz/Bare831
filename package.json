@@ -7,7 +7,12 @@
     "ios": "react-native run-ios",
     "lint": "eslint .",
     "start": "react-native start",
-    "test": "jest"
+    "test": "jest",
+    "build:apk": "echo Iniciando compilacion... && cd android && gradlew.bat assembleRelease",
+    "build:apk:debug": "echo Iniciando compilacion Debug... && cd android && gradlew.bat assembleDebug",
+    "build:apk:debug:verbose": "echo Iniciando compilacion Debug (Verbose)... && cd android && gradlew.bat assembleDebug --info",
+    "clean:android": "echo Limpiando proyecto... && cd android && gradlew.bat clean",
+    "fix:android": "cd android && force_clean.bat"
   },
   "dependencies": {
     "react": "19.2.0",
